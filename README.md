@@ -33,6 +33,6 @@ ersten Konzept bis zum fertigen Installer.
 
 ---
 
-<sub>🇬🇧 Developer & entrepreneur building local-first software. Currently working on
+<sub>Developer & entrepreneur building local-first software. Currently working on
 <a href="https://github.com/jugendvertreterjahall/DLife">DLife</a> – a personal life manager for Windows with an
 on-device AI assistant.</sub>
